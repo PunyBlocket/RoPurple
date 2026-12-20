@@ -64,8 +64,8 @@ window.SITE_CONFIG = {
      cells:    quantidade de manchas (1 a 6) */
   background: {
     animated: true,
-    speed: 1,
-    intensity: 1,
+    speed: 6,
+    intensity: 6,
     cells: 6
   },
 
