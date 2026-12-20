@@ -1,0 +1,16 @@
+PASTA DE DOWNLOADS
+==================
+
+Coloque aqui o arquivo .zip da extensão.
+
+O nome precisa ser igual ao que está no config.js, na parte "download.file".
+Por padrão é:  RoPurple.zip
+
+Para trocar o nome do arquivo, edite no config.js:
+
+  download: {
+    file: "downloads/NOME-DO-SEU-ARQUIVO.zip",
+    ...
+  }
+
+Dica: pode apagar este LEIAME.txt depois que colocar o .zip.

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoPurple</title>
+  <meta name="description" content="Formas recomendadas de melhorar sua experiência no Roblox.">
+  <meta name="theme-color" content="#0c0716">
+
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fundo animado -->
+  <div class="bg" id="bg" aria-hidden="true"></div>
+
+  <!-- Topo -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#inicio" class="brand" aria-label="RoPurple, início">
+        <img class="brand__logo" src="assets/logo.png" alt="" width="30" height="30">
+        <span class="brand__name"><span data-text="shortName">RoPurple</span><sup class="tm">&#8482;&#xFE0E;</sup></span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <div class="social" id="social" hidden></div>
+        <span class="nav__sep" id="socialSep" hidden></span>
+        <a class="nav__link" href="#recursos">Recursos</a>
+        <a class="nav__link" href="#instalar">Instalar</a>
+        <a class="nav__link" href="#faq">Dúvidas</a>
+        <a class="btn btn--small" data-download href="#instalar">Baixar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Início -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <h1 class="hero__title"><span data-text="name">RoPurple Profile Enhancer</span><sup class="tm">&#8482;&#xFE0E;</sup></h1>
+        <p class="hero__tagline" data-text="tagline"></p>
+        <p class="hero__desc" data-text="description"></p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" data-download href="#instalar">
+            <span class="ico" data-icon="download"></span>
+            <span data-download-label>Baixar extensão</span>
+          </a>
+          <a class="btn btn--ghost" href="#instalar">Ver como instalar</a>
+        </div>
+        <p class="hero__info" data-text="downloadInfo"></p>
+        <span class="pill"><span class="pill__dot"></span><span>Versão <span data-text="version">3.14</span></span></span>
+      </div>
+    </section>
+
+    <!-- Recursos -->
+    <section class="section" id="recursos">
+      <div class="container">
+        <div class="section__head">
+          <h2>Por que usar</h2>
+          <p>Tudo pensado para ser simples, leve e útil.</p>
+        </div>
+        <div class="grid" id="features"></div>
+      </div>
+    </section>
+
+    <!-- Instalação -->
+    <section class="section section--alt" id="instalar">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <h2 data-text="stepsTitle">Como instalar</h2>
+          <p data-text="stepsSubtitle"></p>
+        </div>
+
+        <div class="detect">
+          <div class="detect__who">
+            <span class="detect__icon" id="detectIcon"></span>
+            <div>
+              <small>Seu navegador</small>
+              <strong id="detectName">Identificando...</strong>
+            </div>
+          </div>
+          <div class="chips" id="chips" role="tablist" aria-label="Escolher navegador"></div>
+        </div>
+
+        <div class="notice" id="notice" hidden>
+          <span class="notice__icon" data-icon="triangle-alert"></span>
+          <p id="noticeText"></p>
+        </div>
+
+        <ol class="steps" id="steps"></ol>
+
+        <div class="tip" id="tip" hidden>
+          <span class="tip__icon" data-icon="info"></span>
+          <p id="tipText"></p>
+        </div>
+
+        <div class="center">
+          <a class="btn btn--primary" data-download href="#instalar">
+            <span class="ico" data-icon="download"></span>
+            <span data-download-label>Baixar extensão</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dúvidas -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <h2 data-text="faqTitle">Dúvidas frequentes</h2>
+        </div>
+        <div class="faq" id="faqList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__text" data-text="footerText"></p>
+      <p class="footer__disclaimer" data-text="footerDisclaimer"></p>
+    </div>
+  </footer>
+
+  <!-- Botão de música (só aparece se estiver ativado no config.js) -->
+  <button class="music" id="music" type="button" hidden aria-label="Música"></button>
+
+  <noscript>
+    <p style="text-align:center;padding:24px;color:#c09cfc">
+      Ative o JavaScript no seu navegador para ver o conteúdo deste site.
+    </p>
+  </noscript>
+
+  <script src="icons.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

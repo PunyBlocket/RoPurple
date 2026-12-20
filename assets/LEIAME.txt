@@ -1,0 +1,13 @@
+PASTA ASSETS
+============
+
+logo.png, favicon e apple-touch-icon: imagens da sua marca (não apague).
+
+MÚSICA DE FUNDO
+---------------
+1) Coloque aqui o arquivo de áudio (ex.: musica.mp3).
+2) No config.js, na parte "music", escreva o nome do arquivo em "file"
+   e mude "enabled" para true.
+
+Formatos que funcionam em todos os navegadores: .mp3 e .ogg
+Dica: use um arquivo leve (até uns 3 MB) para o site abrir rápido.
