@@ -65,7 +65,7 @@ window.SITE_CONFIG = {
   background: {
     animated: true,
     speed: 6,
-    intensity: 6,
+    intensity: 2,
     cells: 6
   },
 
